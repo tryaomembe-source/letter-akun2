@@ -1,0 +1,6 @@
+# Python bytecode and caches — build noise, never part of the entry.
+__pycache__/
+*.pyc
+
+# My drafting scratchpad; the letter in main.py is the real artifact.
+notes.txt
